@@ -33,6 +33,8 @@
 { "type": "Feature", "properties": { "name": "Nishilas Croissant Place", "kategorie": "dolce", "sterne": 4.23, "notiz": "1,3", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.242014595393234, 45.486122045499641 ] } },
 { "type": "Feature", "properties": { "name": "Linx", "kategorie": "dolce", "sterne": 2.54, "notiz": "daydrinking, caffe, hard dolce", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.242365561308411, 45.486994429062769 ] } },
 { "type": "Feature", "properties": { "name": "BASE bistrot", "kategorie": "dolce", "sterne": 3.88, "notiz": "cafe", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.163917085967185, 45.452359592003603 ] } },
-{ "type": "Feature", "properties": { "name": "Gustavo bistrot", "kategorie": "dolce", "sterne": 4.78, "notiz": "crossaints to good to go", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.161535811053147, 45.454985790353867 ] } }
+{ "type": "Feature", "properties": { "name": "Gustavo bistrot", "kategorie": "dolce", "sterne": 4.78, "notiz": "crossaints to good to go", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.161535811053147, 45.454985790353867 ] } },
+{ "type": "Feature", "properties": { "name": "Cocciuto", "kategorie": "restaurant", "sterne": 2.43, "notiz": "pizza, loud, ok", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.207629338390818, 45.475591215090468 ] } },
+{ "type": "Feature", "properties": { "name": "Osteria Gloria", "kategorie": "restaurant", "sterne": 4.86, "notiz": "fancy interieur, amazing pasta, dessert options", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.183244877635603, 45.471782587465327 ] } }
 ]
 }
