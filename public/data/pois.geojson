@@ -39,6 +39,9 @@
 {"type":"Feature","properties":{"name":"Napiz","kategorie":"restaurant","sterne":4.29,"notiz":"very good pizza napolitan style. appetizers","datum":null,"url":null,"beispiel":false},"geometry":{"type":"Point","coordinates":[9.198903388308517,45.477699588024436]}},
 {"type":"Feature","properties":{"name":"Out of the Box","kategorie":"gelato","sterne":4.95,"notiz":"one of the best. they know us already","datum":null,"url":null,"beispiel":false},"geometry":{"type":"Point","coordinates":[9.207441152856452,45.474778798559448]}},
 {"type":"Feature","properties":{"name":"breakfast cafe","kategorie":"restorant","sterne":2.12,"notiz":"nothing special, but everything gets mapped","datum":null,"url":null,"beispiel":false},"geometry":{"type":"Point","coordinates":[9.181068425822579,45.457189928737165]}},
-{"type":"Feature","properties":{"name":"Crono ","kategorie":"restaurant","sterne":4.35,"notiz":"very nice neighbordhood restaurant","datum":null,"url":null,"beispiel":false},"geometry":{"type":"Point","coordinates":[9.219845658155185,45.474721251184945]}}
+{"type":"Feature","properties":{"name":"Crono ","kategorie":"restaurant","sterne":4.35,"notiz":"very nice neighbordhood restaurant","datum":null,"url":null,"beispiel":false},"geometry":{"type":"Point","coordinates":[9.219845658155185,45.474721251184945]}},
+{ "type": "Feature", "properties": { "name": "ciocolata italiani", "kategorie": "dolce", "sterne": 3.21, "notiz": "unfriendly, sweet", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.154435167354675, 45.478431046424518 ] } },
+{ "type": "Feature", "properties": { "name": "Tradizionale italiane ", "kategorie": null, "sterne": 2.65, "notiz": "mozzarella", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.154578133695184, 45.478139876759904 ] } },
+{ "type": "Feature", "properties": { "name": "Il Lughino", "kategorie": "restaurant", "sterne": 3.98, "notiz": "vegetarian, bio healthy lasagneria", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.187228772369167, 45.474294240348016 ] } }
 ]
 }
