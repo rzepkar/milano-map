@@ -42,6 +42,7 @@
 {"type":"Feature","properties":{"name":"Crono ","kategorie":"restaurant","sterne":4.35,"notiz":"very nice neighbordhood restaurant","datum":null,"url":null,"beispiel":false},"geometry":{"type":"Point","coordinates":[9.219845658155185,45.474721251184945]}},
 { "type": "Feature", "properties": { "name": "ciocolata italiani", "kategorie": "dolce", "sterne": 3.21, "notiz": "unfriendly, sweet", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.154435167354675, 45.478431046424518 ] } },
 { "type": "Feature", "properties": { "name": "Tradizionale italiane ", "kategorie": null, "sterne": 2.65, "notiz": "mozzarella", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.154578133695184, 45.478139876759904 ] } },
-{ "type": "Feature", "properties": { "name": "Il Lughino", "kategorie": "restaurant", "sterne": 3.98, "notiz": "vegetarian, bio healthy lasagneria", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.187228772369167, 45.474294240348016 ] } }
+{ "type": "Feature", "properties": { "name": "Il Lughino", "kategorie": "restaurant", "sterne": 3.98, "notiz": "vegetarian, bio healthy lasagneria", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.187228772369167, 45.474294240348016 ] } },
+{ "type": "Feature", "properties": { "name": "Ughetto", "kategorie": "restaurant", "sterne": 4.56, "notiz": "Umbrian cuisine, a little too lighted, very creative dishes", "datum": null, "url": null, "beispiel": false }, "geometry": { "type": "Point", "coordinates": [ 9.204168427742417, 45.455385087435744 ] } }
 ]
 }
